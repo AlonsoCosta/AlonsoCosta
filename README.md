@@ -2,37 +2,41 @@
 
 ### Estudante de Ciência de Dados & IA 
 
-Estudante do 3º período de Ciência de Dados e Inteligência Artificial na **Universidade Federal da Paraíba (UFPB)**, baseado em João Pessoa, PB.
+Graduando em Ciência de Dados e Inteligência Artificial na **Universidade Federal da Paraíba (UFPB)**, baseado em João Pessoa, PB.
 
 ---
 
 ## 🎯 Em que estou trabalhando agora
 
 - 🎓 Estudante de **Ciência de Dados e Inteligência Artificial**
-- 📊 Interesse em **Data Science aplicada ao Marketing** (comportamento do consumidor, análise de dados, insights)
-- 📚 Em constante aprendizado de **estatística, Python e análise de dados**
+- 📊 Desenvolvendo habilidades em Análise de Dados, Machine Learning e Visualização de Dados
+- 📚 Construindo projetos práticos para compor meu portfólio
 
 ---
 
 ## 🛠️ Stack Técnica
 
-**Linguagens**
-`Python` `SQL` `C`
+### Linguagens
+Python • SQL • C
 
-**Análise & Modelagem**
-`Pandas` `NumPy` `Scikit-Learn` `Matplotlib` `Seaborn`
+### Dados e Machine Learning
+Pandas • NumPy • Scikit-Learn
 
-**Engenharia & Deploy**
-`FastAPI` `Docker` `Git`
+### Visualização de Dados
+Matplotlib • Seaborn • Power BI
 
-**Ambiente**
-`Linux (Ubuntu)` `VS Code` `Notion`
+### Ferramentas
+Git • Docker • Linux (Ubuntu) • VS Code
 
 ---
 
-## 📌 Projetos em destaque
+## 📌 Objetivos
 
-> 🚧 Em desenvolvimento — em breve projetos práticos de Data Science aplicada ao Marketing
+- Construir um portfólio sólido em Ciência de Dados
+- Desenvolver projetos de Machine Learning
+- Participar de iniciativas acadêmicas e profissionais
+- Contribuir para soluções orientadas por dados
+
 
 ---
 
