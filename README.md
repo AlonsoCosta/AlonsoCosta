@@ -1,11 +1,9 @@
-<h1 align="center">Alonso Costa</h1>
+# Alonso Costa
 
-<p align="center">
-  <b>HPC & Infraestrutura para IA</b> · Ciência de Dados e IA @ UFPB<br>
-  Interesse em fazer modelos de IA rodarem rápido e em escala: GPUs, paralelismo, clusters e containers.
-</p>
+**HPC & Infraestrutura para IA** · Ciência de Dados e IA @ UFPB<br>
+Interesse em fazer modelos de IA rodarem rápido e em escala: GPUs, paralelismo, clusters e containers.
 
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/alonso-costa-3ab7a3286/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:costaalonso40@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/João%20Pessoa%2C%20PB-Brasil-009C3B?style=flat" alt="Localização">
@@ -16,19 +14,9 @@
 
 ### Sobre mim
 
-Estudo Ciência de Dados e Inteligência Artificial na **Universidade Federal da Paraíba** (2025–2029) e estou direcionando minha formação para **High Performance Computing aplicado a IA**. Hoje sou **estagiário de HPC no TRIL Lab / DHARMA-AI**, onde trabalho com computação de alto desempenho para cargas de trabalho de IA.
+Graduando em Ciência de Dados e Inteligência Artificial pela **Universidade Federal da Paraíba** (2025–2029), com formação direcionada à **Computação de Alto Desempenho (HPC) aplicada à Inteligência Artificial**. Atualmente atuo como **estagiário de HPC no TRIL Lab / DHARMA-AI**, contribuindo com soluções de computação de alto desempenho para cargas de trabalho de IA.
 
-Venho do suporte técnico e da infraestrutura (curso técnico e estágio em TI), então me sinto em casa com Linux, hardware e redes. Agora estou levando essa base para GPUs, sistemas distribuídos e treinamento de modelos em escala.
-
----
-
-### Experiência
-
-| Cargo | Onde | Período |
-|---|---|---|
-| **High Performance Computing Intern** | TRIL Lab / DHARMA-AI | out/2026 – atual |
-| **Monitor Bolsista**, PET Informação e Saúde Digital | UFPB | out/2026 – atual |
-| **Técnico de Suporte em TI** (estágio) | 14ª Gerência Regional de Ensino da Paraíba | jul/2024 – dez/2024 |
+Possuo formação técnica e experiência em suporte e infraestrutura de TI, com domínio de ambientes Linux, hardware e redes. Busco aplicar essa base ao uso de GPUs, a sistemas distribuídos e ao treinamento de modelos em larga escala.
 
 ---
 
