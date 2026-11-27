@@ -14,7 +14,7 @@ Interesse em fazer modelos de IA rodarem rápido e em escala: GPUs, paralelismo,
 
 ### Sobre mim
 
-Graduando em Ciência de Dados e Inteligência Artificial pela **Universidade Federal da Paraíba**, com formação direcionada à **Computação de Alto Desempenho (HPC) aplicada à Inteligência Artificial**. Atualmente atuo como **estagiário de HPC no TRIL Lab / DHARMA-AI**, contribuindo com soluções de computação de alto desempenho para cargas de trabalho de IA.
+Graduando em Ciência de Dados e Inteligência Artificial pela **Universidade Federal da Paraíba**, com formação direcionada à **Computação de Alto Desempenho (HPC) aplicada à Inteligência Artificial**. Atualmente atuo como **estagiário de HPC no TRIL Lab**, contribuindo com soluções de computação de alto desempenho para cargas de trabalho de IA.
 
 Possuo formação técnica e experiência em suporte e infraestrutura de TI, com domínio de ambientes Linux, hardware e redes. Busco aplicar essa base ao uso de GPUs, a sistemas distribuídos e ao treinamento de modelos em larga escala.
 
